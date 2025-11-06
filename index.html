@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timecodes</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="info">
+      <h1>Timecodes</h1>
+      <p>Follow the steps below to remove an Ad break from a list of timecodes.</p>
+    </div>
+    <h2>Step 1.</h2>
+    <p>Upload a tab delimited CVS file from Premiere or copy the file into the textarea below. Example: <a href="./example.mp4.csv">example.mp4.csv</a></p>
+    <input type="file" class="csv-input" name="csv-input" accept=".csv" />
+    <textarea class="paste-in" name="paste-in" rows="4" cols="50"></textarea>
+    <h2>Step 2.</h2>
+    <p>After uploading or pasting content in Step 1, check the box beside any timecode that is an Ad in the list below.</p>
+    <div class="edit-lines"></div>
+    <h2>Step 3.</h2>
+    <p>Copy the edited timecode list below. Checked rows above have been removed and timecodes have been edited accordingly.</p>
+    <textarea class="copy-out" name="copy-out" rows="4" cols="50"></textarea>
+    <script src="main.js"></script>
+  </body>
+</html>
